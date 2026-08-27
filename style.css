@@ -1,0 +1,96 @@
+/* ==========================================
+1. GLOBAL LAYOUT & CONTAINER STYLES
+   ========================================== */
+/* Main application canvas background */
+.main {
+    background-color: #f8f9fa;
+}
+
+/* Primary dashboard header */
+h1 {
+    font-size: 48px !important;
+    font-weight: 700 !important;
+    text-align: center !important;
+    color: #0f172a !important;
+    margin-bottom: 10px !important;
+}
+
+/* Dashboard subtitle/caption */
+[data-testid="stCaption"] {
+    font-size: 20px !important;
+    text-align: center !important;
+    color: #64748b !important;
+    font-weight: 500 !important;
+}
+
+
+/* ==========================================
+2. KPI METRICS & CARD COMPONENTS
+   ========================================== */
+/* Metric card container - Standardized sizing & layout */
+[data-testid="stMetric"] {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    height: 120px; /* Enforce uniform height across cards */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Interactive hover state for KPI cards */
+[data-testid="stMetric"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+/* Metric label typography */
+[data-testid="stMetricLabel"] {
+    font-size: 0.85rem !important;
+    font-weight: 600 !important;
+    color: #64748b !important;
+}
+
+/* Metric numerical value typography */
+[data-testid="stMetricValue"] {
+    font-size: 1.6rem !important;
+    font-weight: 700 !important;
+    color: #0f172a !important;
+}
+
+
+/* ==========================================
+3. DATA VISUALIZATION CONTAINERS
+   ========================================== */
+/* Plotly chart container styling & spacing */
+.stPlotlyChart {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 15px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    margin-bottom: 25px !important; /* Vertical spacing between chart rows */
+}
+
+
+/* ==========================================
+4. NAVIGATION & TAB COMPONENTS
+   ========================================== */
+/* Tab list wrapper spacing */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+/* Individual tab button styling */
+.stTabs [data-baseweb="tab"] {
+    height: 45px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 0px 20px;
+    border: 1px solid #e2e8f0;
+    font-weight: 600;
+}

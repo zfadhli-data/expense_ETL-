@@ -1,0 +1,143 @@
+transaction_id,date,account_id,category,description,amount,currency,status
+1,1/1/2025,CHK-001, Rent , Monthly Rent Payment - Month 1 ,"MYR 1,500.00",myr,cleared  
+2,1/4/2025, CHK-001 ,Utilities,Electricity Bill (TNB),133.24,MYR,cleared  
+3,, CHK-001 ,UTILITIES,Water Utility Bill,RM 21.87,MYR,Pending
+4,1/8/2025,CHK-001,utilities,Fiber Broadband Internet,MYR 139.00,MYR,scheduled
+5,1/9/2025,SAV-010, Interest ,Savings Account Interest,,MYR,CLEARED
+6,1/11/2025,CHK-001,Salary,Monthly Salary Deposit,"MYR 5,500.00",MYR,CLEARED
+7,1/3/2025, CHK-001 ,groceries,Supermarket Groceries,RM 255.43,MYR,cleared
+8,1/18/2025,N/A,Groceries,Fresh Market & Wholesale, RM 179.97 ,MYR,scheduled
+9,1/7/2025,CC-100,DINING,Restaurant Lunch with Team,58.13,MYR,pending
+10,1/22/2025,CC-100,DINING,Cafe & Coffee,RM 28.83,MYR,cleared
+11,1/25/2025,CHK-001,Fees,Account Maintenance Fee,RM10.00,MYR,CLEARED
+12,2/1/2025,CHK-001,Rent, Monthly Rent Payment - Month 2 ,"1,500.00",RM,cleared  
+13,2/4/2025,chk-001, Utilities ,Electricity Bill (TNB),169.73,MYR,Pending
+14,2/6/2025,CHK-001,Utilities,Water Utility Bill,20.55,MYR,PENDING
+15,,CHK-001,utilities,Fiber Broadband Internet,MYR 139.00,MYR,cleared  
+16,2/9/2025,SAV-010,INTEREST,Savings Account Interest,MYR 22.93,MYR,pending
+17,2/11/2025,CHK-001,SALARY,Monthly Salary Deposit,"MYR 5,500.00",MYR,cleared
+18,2/3/2025,CHK-001,Groceries,Supermarket Groceries,RM 242.03,MYR,Pending
+19,2/18/2025,chk-001,GROCERIES,Fresh Market & Wholesale,RM 245.84,MYR,PENDING
+20,2/7/2025,CC-100, Dining ,Restaurant Lunch with Team,RM 117.55,MYR,CLEARED
+21,2/22/2025,N/A,DINING,Cafe & Coffee,40.80,MYR,Pending
+22,2025-02-25,CHK-001,Fees,Account Maintenance Fee,10.00,MYR,Pending
+23,3/1/2025,CHK-001,Rent, Monthly Rent Payment - Month 3 ,"MYR 1,500.00",RM,CLEARED
+24,3/4/2025,CHK-001,Utilities,Electricity Bill (TNB), RM 171.90 ,MYR,CLEARED
+25,3/6/2025,CHK-001,Utilities,Water Utility Bill,RM 36.23,MYR,cleared
+26,3/8/2025,CHK-001,utilities,Fiber Broadband Internet, RM 139.00 ,MYR,Cleared
+27,3/9/2025,SAV-010,Interest,Savings Account Interest,RM19.54,MYR,scheduled
+28,3/11/2025,CHK-001,Salary,Monthly Salary Deposit,RM 5500.00,MYR,cleared
+29,3/3/2025,CHK-001, Groceries ,Supermarket Groceries,RM 341.59,MYR,Pending
+30,3/18/2025,CHK-001,Groceries,Fresh Market & Wholesale,RM 129.69,MYR,cleared  
+31,2025-03-07,CC-100,Dining,Restaurant Lunch with Team,RM 117.83,MYR,pending
+32,3/22/2025,CC-100,DINING,Cafe & Coffee,RM17.06,MYR,pending
+33,3/14/2025,CC-100,TRAVEL,Tokyo Hotel Reservation,"¥45,000",jpy,Cleared
+34,3/16/2025,CC-100,TRAVEL,Shinkansen Bullet Train Ticket,"¥13,870",JPY,Cleared
+35,,CHK-001,FEES,Account Maintenance Fee,RM 10.00,MYR,Cleared
+36,4/1/2025, CHK-001 , Rent , Monthly Rent Payment - Month 4 ,"MYR 1,500.00",MYR,cleared  
+37,4/4/2025,CHK-001,Utilities,Electricity Bill (TNB), RM 117.63 ,MYR,PENDING
+38,4/6/2025,CHK-001,utilities,Water Utility Bill,44.96,MYR,CLEARED
+39,4/8/2025,CHK-001,utilities,Fiber Broadband Internet,RM 139.00,MYR,Cleared
+40,N/A,SAV-010,Interest,Savings Account Interest, RM 21.87 ,MYR,PENDING
+41,4/11/2025,CHK-001,salary,Monthly Salary Deposit,"RM 5,500.00",MYR,pending
+42,4/3/2025,CHK-001, Groceries ,Supermarket Groceries,237.62,MYR,CLEARED
+43,4/18/2025,CHK-001,Groceries,Fresh Market & Wholesale,179.89,MYR,CLEARED
+44,2025-04-07, CC-100 , Dining ,Restaurant Lunch with Team,RM52.24,MYR,cleared
+45,4/22/2025,CC-100,Dining,Cafe & Coffee,MYR 35.10,MYR,scheduled
+46,4/25/2025,CHK-001,Fees,Account Maintenance Fee,RM 10.00,MYR,CLEARED
+47,5/1/2025,CHK-001, Rent , Monthly Rent Payment - Month 5 ,"RM 1,500.00",RM,Pending
+48,2025-05-04,CHK-001,UTILITIES,Electricity Bill (TNB), RM 166.51 ,MYR,cleared
+49,5/6/2025,CHK-001,Utilities,Water Utility Bill,RM 20.72,MYR,Pending
+50,5/8/2025,chk-001,UTILITIES,Fiber Broadband Internet,139.00,MYR,CLEARED
+51,09/05/2025,SAV-010,interest,Savings Account Interest,13.65,MYR,scheduled
+52,5/11/2025,chk-001,Salary,Monthly Salary Deposit," RM 5,500.00 ",MYR,CLEARED
+53,5/3/2025,chk-001,Groceries,Supermarket Groceries,188.46,MYR,scheduled
+54,5/18/2025,CHK-001,Groceries,Fresh Market & Wholesale,RM 154.49,MYR,scheduled
+55,2025-05-07,CC-100,Dining,Restaurant Lunch with Team,RM 81.50,MYR,pending
+56,5/22/2025,CC-100,dining,Cafe & Coffee,RM21.13,MYR,PENDING
+57,5/25/2025, CHK-001 , Fees ,Account Maintenance Fee,RM10.00,MYR,Cleared
+58,6/1/2025,CHK-001,Rent, Monthly Rent Payment - Month 6 ,"MYR 1,500.00",RM,CLEARED
+59,6/4/2025,CHK-001, Utilities ,Electricity Bill (TNB),RM 111.31,MYR,scheduled
+60,6/6/2025,CHK-001, utilities ,Water Utility Bill,RM 27.24,MYR,Cleared
+61,6/8/2025,CHK-001,Utilities,Fiber Broadband Internet,RM 139.00,MYR,pending
+62,6/9/2025,SAV-010,interest,Savings Account Interest,RM 19.12,MYR,pending
+63,6/11/2025,chk-001,Salary,Monthly Salary Deposit," RM 5,500.00 ",MYR,pending
+64,6/3/2025,CHK-001,GROCERIES,Supermarket Groceries,RM220.17,MYR,Cleared
+65,6/18/2025,CHK-001,groceries,Fresh Market & Wholesale,148.34,MYR,cleared  
+66,6/7/2025,CC-100, Dining ,Restaurant Lunch with Team,MYR 96.09,MYR,Pending
+67,6/22/2025,CC-100,DINING,Cafe & Coffee,MYR 28.19,MYR,PENDING
+68,6/12/2025,CC-100,Travel,Singapore Hotel Booking,S$280.50,SGD,cleared  
+69,6/14/2025,N/A,Travel,Universal Studios SG Ticket,$164.00,SGD,scheduled
+70,6/25/2025,CHK-001,fees,Account Maintenance Fee, RM 10.00 ,MYR,pending
+71,7/1/2025,CHK-001,RENT, Monthly Rent Payment - Month 7 ,"1,500.00",MYR,Pending
+72,7/4/2025, CHK-001 ,UTILITIES,Electricity Bill (TNB),112.74,MYR,Cleared
+73,7/6/2025,CHK-001, utilities ,Water Utility Bill, RM 30.22 ,MYR,cleared
+74,7/8/2025,CHK-001,utilities,Fiber Broadband Internet, RM 139.00 ,MYR,scheduled
+75,7/9/2025,SAV-010,Interest,Savings Account Interest, RM 27.72 ,MYR,Cleared
+76,7/11/2025,CHK-001, Salary ,Monthly Salary Deposit,"MYR 5,500.00",MYR,CLEARED
+77,7/3/2025,CHK-001,Groceries,Supermarket Groceries,MYR 318.24,MYR,CLEARED
+78,7/18/2025,CHK-001,Groceries,Fresh Market & Wholesale,RM122.92,MYR,Pending
+79,7/7/2025,CC-100,DINING,Restaurant Lunch with Team,RM 120.00,MYR,CLEARED
+80,7/22/2025,CC-100,dining,Cafe & Coffee, RM 16.13 ,MYR,Cleared
+81,7/25/2025,chk-001,FEES,Account Maintenance Fee, RM 10.00 ,MYR,Cleared
+82,8/1/2025,,Rent, Monthly Rent Payment - Month 8 ,"RM1,500.00",MYR ,PENDING
+83,8/4/2025,CHK-001,UTILITIES,Electricity Bill (TNB),147.38,MYR,Pending
+84,8/6/2025,CHK-001, utilities ,Water Utility Bill,31.54,MYR,scheduled
+85,8/8/2025,CHK-001,Utilities,Fiber Broadband Internet,RM 139.00,MYR,cleared
+86,8/9/2025,SAV-010,Interest,Savings Account Interest, RM 28.82 ,MYR,CLEARED
+87,8/11/2025,CHK-001,Salary,Monthly Salary Deposit," RM 5,500.00 ",MYR,Cleared
+88,8/3/2025, CHK-001 ,GROCERIES,Supermarket Groceries,RM 318.84,MYR,scheduled
+89,N/A,CHK-001,GROCERIES,Fresh Market & Wholesale,RM181.79,MYR,cleared
+90,8/7/2025, CC-100 ,Dining,Restaurant Lunch with Team,RM 104.35,MYR,cleared  
+91,8/22/2025, CC-100 , dining ,Cafe & Coffee,N/A,MYR,CLEARED
+92,,CHK-001,FEES,Account Maintenance Fee,MYR 10.00,MYR,scheduled
+93,2025-09-01,CHK-001,Rent, Monthly Rent Payment - Month 9 ,"RM1,500.00",MYR ,cleared  
+94,N/A,CHK-001, Utilities ,Electricity Bill (TNB),N/A,MYR,pending
+95,9/6/2025,CHK-001,utilities,Water Utility Bill,35.37,MYR,Cleared
+96,9/8/2025, CHK-001 ,Utilities,Fiber Broadband Internet, RM 139.00 ,MYR,cleared
+97,9/9/2025,SAV-010, Interest ,Savings Account Interest,RM 29.66,MYR,Pending
+98,9/11/2025,CHK-001,salary,Monthly Salary Deposit,"MYR 5,500.00",MYR,Pending
+99,03/09/2025,CHK-001,Groceries,Supermarket Groceries,MYR 318.30,MYR,cleared  
+100,9/18/2025,CHK-001,GROCERIES,Fresh Market & Wholesale,249.84,MYR,cleared
+101,9/7/2025,,DINING,Restaurant Lunch with Team,RM 111.43,MYR,scheduled
+102,9/22/2025,CC-100,Dining,Cafe & Coffee,RM 16.10,MYR,Pending
+103,9/15/2025,,Travel,Paris Flight Booking,EUR 650.00,EUR,scheduled
+104,9/25/2025,CHK-001, Fees ,Account Maintenance Fee,RM10.00,MYR,cleared  
+105,10/1/2025,CHK-001,Rent, Monthly Rent Payment - Month 10 ,"RM 1,500.00",MYR ,CLEARED
+106,10/4/2025,CHK-001,UTILITIES,Electricity Bill (TNB),RM 148.18,myr,PENDING
+107,10/6/2025,CHK-001, utilities ,Water Utility Bill,24.17,MYR,cleared
+108,10/8/2025,CHK-001,Utilities,Fiber Broadband Internet,RM 139.00,MYR,cleared
+109,N/A,SAV-010,Interest,Savings Account Interest,RM21.24,MYR,cleared
+110,11/10/2025,CHK-001, Salary ,Monthly Salary Deposit,,MYR,CLEARED
+111,10/3/2025,CHK-001,Groceries,Supermarket Groceries, RM 245.09 ,MYR,Cleared
+112,10/18/2025,CHK-001,Groceries,Fresh Market & Wholesale,RM191.03,MYR,Pending
+113,10/7/2025,CC-100,DINING,Restaurant Lunch with Team,N/A,MYR,Cleared
+114,10/22/2025,CC-100,dining,Cafe & Coffee,MYR 18.53,MYR,cleared  
+115,10/25/2025,CHK-001, Fees ,Account Maintenance Fee,RM10.00,MYR,CLEARED
+116,11/1/2025,CHK-001, Rent , Monthly Rent Payment - Month 11 ,"MYR 1,500.00",RM,Pending
+117,11/4/2025,CHK-001,Utilities,Electricity Bill (TNB),MYR 172.39,MYR,Cleared
+118,11/6/2025,CHK-001,utilities,Water Utility Bill,RM44.63,MYR,cleared  
+119,,CHK-001,Utilities,Fiber Broadband Internet, RM 139.00 ,MYR,Cleared
+120,11/9/2025, SAV-010 ,Interest,Savings Account Interest,19.17,MYR,scheduled
+121,11/11/2025,CHK-001,salary,Monthly Salary Deposit,RM 5500.00,MYR,CLEARED
+122,11/3/2025,CHK-001,Groceries,Supermarket Groceries, RM 201.82 ,MYR,Cleared
+123,11/18/2025, CHK-001 ,groceries,Fresh Market & Wholesale,RM 265.71,MYR,Cleared
+124,11/7/2025,cc-100,DINING,Restaurant Lunch with Team,RM 70.95,MYR,CLEARED
+125,11/22/2025,CC-100,dining,Cafe & Coffee, RM 23.23 ,MYR,CLEARED
+126,11/10/2025,cc-100,Travel,International Flight (US Carrier), $420.00 ,USD,Pending
+127,11/25/2025,CHK-001,fees,Account Maintenance Fee,MYR 10.00,MYR,PENDING
+128,12/1/2025,CHK-001, Rent , Monthly Rent Payment - Month 12 ,"RM 1,500.00",MYR ,PENDING
+129,12/4/2025,CHK-001,UTILITIES,Electricity Bill (TNB),RM 166.33,myr,CLEARED
+130,12/6/2025,chk-001, utilities ,Water Utility Bill, RM 32.11 ,MYR,Cleared
+131,12/8/2025,CHK-001,Utilities,Fiber Broadband Internet,RM139.00,MYR,Pending
+132,12/9/2025, SAV-010 ,INTEREST,Savings Account Interest,RM20.40,MYR,Cleared
+133,2025-12-11,CHK-001, Salary ,Monthly Salary Deposit,"5,500.00",MYR,pending
+134,12/3/2025,CHK-001,Groceries,Supermarket Groceries,RM338.74,MYR,Cleared
+135,12/18/2025,CHK-001, groceries ,Fresh Market & Wholesale,RM 260.65,MYR,scheduled
+136,12/7/2025,CC-100,DINING,Restaurant Lunch with Team,,MYR,PENDING
+137,12/22/2025,CC-100, dining ,Cafe & Coffee,N/A,MYR,CLEARED
+138,12/25/2025,CHK-001,Fees,Account Maintenance Fee,RM 10.00,MYR,cleared
+11,1/25/2025,CHK-001,Fees,Account Maintenance Fee,RM10.00,MYR,CLEARED
+26,3/8/2025,CHK-001,utilities,Fiber Broadband Internet, RM 139.00 ,MYR,Cleared
+139,1/20/2025,CHK-001,Rent,Overcharge Correction Refund,(RM 50.00),MYR,cleared
+140,2025-13-45,CHK-001,Utilities,System Error Log Entry,RM 0.00,MYR,pending
